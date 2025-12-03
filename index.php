@@ -14,6 +14,7 @@
             <li><a href="about.php">Acerca de</a></li>
             <li><a href="contact.php">Contacto</a></li>
         </ul>
-    </nav> 
+    </nav>
+<h3>ya esta quedando listo</h3> 
 </body>
 </html>
